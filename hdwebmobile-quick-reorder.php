@@ -35,6 +35,7 @@ register_deactivation_hook(__FILE__, array(HDQR_Activator::class, 'deactivate'))
 add_action('before_woocommerce_init', function () {
     if (class_exists('\Automattic\WooCommerce\Utilities\FeaturesUtil')) {
         \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('custom_order_tables', HDQR_PLUGIN_FILE, true);
+        \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('cart_checkout_blocks', HDQR_PLUGIN_FILE, true);
     }
 });
 
