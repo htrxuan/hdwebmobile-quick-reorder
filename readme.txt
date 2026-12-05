@@ -2,7 +2,7 @@
 Contributors: htrxuan
 Donate link: https://paypal.me/htrxuan/20
 Tags: reorder, order again, purchase lists, quick order, b2b
-Requires at least: 6.9
+Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.0
@@ -10,7 +10,7 @@ Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-One-click reorder, saved purchase lists and add-by-SKU for repeat and wholesale buyers, right in My Account.
+One-click reorder, saved purchase lists and add-by-SKU for repeat and wholesale buyers, right in My Account, with prices and stock checked live.
 
 == Description ==
 
@@ -24,13 +24,14 @@ Customers who buy the same things again and again (offices, restaurants, salons,
 
 Products always go into the cart at today's price. Anything that is no longer for sale or out of stock is skipped, with a message naming it.
 
-= Security by design =
+= Technical & Security Highlights =
 * Every action needs a logged-in customer and a nonce for that action.
 * Customers can only reorder their own orders and only see and change their own lists; the customer is always taken from the login, never from the request.
 * Prices are never stored in lists; the cart always uses the product's current price.
 * Quantities are capped and every product id is checked before anything is added.
+* **HPOS compatible.** Declared compatible with WooCommerce High-Performance Order Storage. Order data, where used, goes through the WooCommerce order API.
 
-= Limitations (please read before installing) =
+= Scope & Limitations =
 * Customers need an account: guest orders cannot be reordered.
 * Up to 20 lists per customer and 200 products per list.
 * No list sharing between customers in this version.
